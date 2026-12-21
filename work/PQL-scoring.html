@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -45,17 +45,18 @@
 
         <section>
           <h2>The challenge</h2>
-          <p class="lead">A trial sign-up doesn’t necessarily indicate that a customer has experienced product value or is ready to purchase.</p>
-          <p>Sales teams need more than contact information to prioritise opportunities effectively. The question was:</p>
-          <p class="question">Could we use actual product behaviour to identify customers demonstrating meaningful engagement?</p>
-        </section>
+          <p class="lead">A trial sign-up doesn’t necessarily indicate that a user has experienced meaningful product value or is ready to purchase.</p>
+           <p>Sales teams needed <strong>greater visibility into product engagement</strong> 
+            to identify promising leads, prioritise their pipelines and improve conversion opportunities.</p>
+           <p class="question">Could we use actual product behaviour to identify high-potential leads and make these insights easily accessible to sales teams?</p>
+</section>
 
         <section>
           <h2>My approach</h2>
           <ol class="steps">
             <li>
               <div>
-                <h3>Defining meaningful behaviour</h3>
+                <h3>Defining meaningful value</h3>
                 <p>Developed Product-Qualified Lead criteria based on onboarding completion and engagement with core workflows. The signals include:</p>
                 <ul class="bullets">
                   <li>Creating or viewing a sales invoice</li>
@@ -69,7 +70,8 @@
             <li>
               <div>
                 <h3>Connecting product data</h3>
-                <p>Used product activity captured through Pendo and available through Snowflake to build reporting in Power BI.</p>
+                <p>Leveraged product activity data captured through Pendo and synced via Snowflake to build a Power BI report, 
+                  making user behaviour and activation insights easily accessible to sales teams. Long term goal for is for PQL data to live in Salesforce.</p>
               </div>
             </li>
             <li>
@@ -81,7 +83,7 @@
                   <li>Users who completed onboarding but have not engaged with a qualifying workflow</li>
                   <li>Product-qualified leads</li>
                 </ul>
-                <p>The objective was to help Sales prioritise follow-up while giving Product visibility into activation opportunities.</p>
+                <p>The objective was to turn product behaviour into actionable sales insights, helping sales teams identify high-potential leads and prioritise their pipelines.</p>
               </div>
             </li>
           </ol>
@@ -94,9 +96,9 @@
 
         <section class="impact reveal">
           <span class="eyebrow">Outcome</span>
-          <h2 class="impact__title">A behaviour-based qualification framework</h2>
-          <p class="impact__text">A product-behaviour-based qualification framework and Power BI reporting capability.</p>
-          <p class="impact__note">Next phase: making this information available within Salesforce.</p>
+          <h2 class="impact__title">Scaling product intelligence across European sales</h2>
+          <p class="impact__text">Developed a in-product lead qualification framework, now being integrated into 
+            Salesforce to support Sage Active sales teams across Europe in identifying and prioritising high-potential leads.</p>
         </section>
 
         <figure class="figure reveal">
@@ -204,7 +206,7 @@
     </div>
 
     <nav class="next wrap" aria-label="Back to the start">
-      <a href="/work/online-payments/">
+      <a href="online-payments.html">
         <div>
           <span class="eyebrow">Back to · Case study 01</span>
           <p class="next__title">Turning feature awareness into adoption</p>
@@ -217,7 +219,6 @@
   <footer class="footer">
     <div class="wrap footer__inner">
       <div>
-        <p class="footer__cta">Let’s talk about product growth.</p>
         <div class="footer__links">
           <a href="mailto:melentha@hotmail.com">melentha@hotmail.com</a>
           <a href="https://www.linkedin.com/in/melenthabisetty" target="_blank" rel="noopener">LinkedIn</a>
@@ -227,6 +228,6 @@
     </div>
   </footer>
 
-  <script src="/assets/site.js" defer></script>
+  <script src="../assets/site.js" defer></script>
 </body>
 </html>
