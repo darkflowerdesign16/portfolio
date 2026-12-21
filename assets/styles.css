@@ -627,7 +627,18 @@ a { color: inherit; }
   padding: 0.2rem 0.6rem;
 }
 
-.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.fig-pair {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.fig-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
 .fig-pair .ph { --ratio: 4 / 5; }
 
 /* Next case */
